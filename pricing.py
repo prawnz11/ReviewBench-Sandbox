@@ -1,3 +1,3 @@
 def calculate_price(price, quantity):
-    x = price * quantity
-    return x
+    total_price = price * quantity
+    return total_price
